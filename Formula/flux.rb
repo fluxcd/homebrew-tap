@@ -5,12 +5,12 @@
 class Flux < Formula
   desc "CLI for GitOps continuous delivery"
   homepage "https://fluxcd.io/"
-  version "2.10.1"
+  version "2.10.2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_amd64.tar.gz"
-      sha256 "0e083b1a53887ffee1624c67de74eea3ed9d7fd0215efb4b4090c8cc97abb824"
+      url "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_amd64.tar.gz"
+      sha256 "f3b20a5e38f493e392ecf470614ec14a5b75612e00eaafe5cadf6fe8310e8926"
 
       define_method(:install) do
         bin.install "flux"
@@ -19,8 +19,8 @@ class Flux < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_darwin_arm64.tar.gz"
-      sha256 "c0a8dc285c568905ae38e25074985f3181c82a3c8d66316959561f27a626909d"
+      url "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_darwin_arm64.tar.gz"
+      sha256 "2528aa7412f54b4db95526ced887439d4900487b65ffecd772d08d6cf9016ca1"
 
       define_method(:install) do
         bin.install "flux"
@@ -32,8 +32,8 @@ class Flux < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_amd64.tar.gz"
-      sha256 "967365ff84aabc97871827ff33713ef0c09f62dd83c18759e3a5e39adcea9285"
+      url "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_amd64.tar.gz"
+      sha256 "bb8d4e122bbd22224ecbbd519e0ef65d74e2468410f4293ad56926d1db769544"
       define_method(:install) do
         bin.install "flux"
 
@@ -41,8 +41,8 @@ class Flux < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/fluxcd/flux2/releases/download/v2.10.1/flux_2.10.1_linux_arm64.tar.gz"
-      sha256 "da18ddb25c9614405d9e2f13ad014fd660bfcbe7218674cabf9325db73f811e2"
+      url "https://github.com/fluxcd/flux2/releases/download/v2.10.2/flux_2.10.2_linux_arm64.tar.gz"
+      sha256 "08465ab8689552fa14cf595e83ce643f2a8576eb8b01251d7d7e5604302a82c6"
       define_method(:install) do
         bin.install "flux"
 
